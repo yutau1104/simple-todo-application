@@ -55,6 +55,7 @@
                 if (title === "") return;
                 titleInput.value = "";
 
+                console.log(title);
                 addTask(title)
             }
         }
@@ -143,7 +144,7 @@
             <p class="todo-list-caption">今日は何をしようかしら？</p>
         </div>
         <div class="todo-list">
-            <form id="todo-list-form">
+            <form  id="todo-list-form">
                 <input id="todo-title-filed" placeholder="何をしよう？">
                 <button>登録</button>
             </form>
